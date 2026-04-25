@@ -1,0 +1,27 @@
+# Environment
+.env
+__pycache__/
+
+# Claude memory
+.claude/
+claude_memory/
+
+# Data
+dataset/
+
+# Outputs
+results.json
+
+# Source reference (not part of this reproduction)
+MultiAgentESC_source/
+*.pdf
+*MeshGraph*.md
+*claude的instruction*.md
+
+# Debug / dev scripts
+debug_single_turn.py
+driver.py
+inner_workflow.py
+outer_process.py
+three_agent_strategy_discussion.py
+*instruction*.md
