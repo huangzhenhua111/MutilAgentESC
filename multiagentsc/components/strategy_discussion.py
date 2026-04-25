@@ -39,14 +39,7 @@ def create_strategy_discussion_graph(model: OpenAIModel):
             Agent,
             role_name="agent_0",
             instructions="You are a psychological counseling expert.",
-            prompt_template=(
-                "{message}\n\n"
-                "You are participant 1 in the strategy discussion.\n"
-                "Please continue the discussion.\n"
-                "Output format:\n"
-                "Strategy: [strategy]\n"
-                "Reasoning: [reasoning]"
-            ),
+            prompt_template="{message}",
             model_settings={"max_tokens": 400},
             formatters=PlainTextFormatter(),
         ),
@@ -54,14 +47,7 @@ def create_strategy_discussion_graph(model: OpenAIModel):
             Agent,
             role_name="agent_1",
             instructions="You are a psychological counseling expert.",
-            prompt_template=(
-                "{message}\n\n"
-                "You are participant 2 in the strategy discussion.\n"
-                "Please continue the discussion. Try to choose a different strategy from others as much as possible.\n"
-                "Output format:\n"
-                "Strategy: [strategy]\n"
-                "Reasoning: [reasoning]"
-            ),
+            prompt_template="{message}",
             model_settings={"max_tokens": 400},
             formatters=PlainTextFormatter(),
         ),
@@ -69,14 +55,7 @@ def create_strategy_discussion_graph(model: OpenAIModel):
             Agent,
             role_name="agent_2",
             instructions="You are a psychological counseling expert.",
-            prompt_template=(
-                "{message}\n\n"
-                "You are participant 3 in the strategy discussion.\n"
-                "Please continue the discussion. Try to choose a different strategy from others as much as possible.\n"
-                "Output format:\n"
-                "Strategy: [strategy]\n"
-                "Reasoning: [reasoning]"
-            ),
+            prompt_template="{message}",
             model_settings={"max_tokens": 400},
             formatters=PlainTextFormatter(),
         ),
